@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #2d3436;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background-color: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 20px 40px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: #888;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.link {
+    text-decoration: none;
+    color: #333;
+}
+
+.pic img {
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.info h2 {
+    margin: 10px 0 5px 0;
+    color: #2d3436;
+    font-size: 22px;
+}
+
+.info p {
+    color: #b2bec3;
+    margin: 0 0 25px 0;
+    font-size: 14px;
+}
+
+.track {
+    width: 100%;
+    margin-bottom: 25px;
+    height: 6px;
+    background-color: #dfe6e9;
+    border-radius: 10px;
+    position: relative;
+}
+
+.fill {
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(to right, #6c5ce7, #a29bfe);
+    border-radius: 10px;
+    position: relative;
+}
+
+.fill::after {
+    content: '';
+    position: absolute;
+    right: -5px;
+    top: -3px;
+    width: 12px;
+    height: 12px;
+    background-color: #6c5ce7;
+    border-radius: 50%;
+}
+
+.timer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #b2bec3;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.btn {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #b2bec3;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    color: #6c5ce7;
+}
+
+.play {
+    width: 70px;
+    height: 70px;
+    background-color: #6c5ce7;
+    color: white;
+    border-radius: 50%;
+    font-size: 30px;
+    box-shadow: 0px 10px 20px rgba(108, 92, 231, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.play:hover {
+    transform: scale(1.1);
+    background-color: #5849be;
+    color: white;
+}
